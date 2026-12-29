@@ -12,10 +12,10 @@ export function ContactInfo() {
             <h3 className="font-medium text-foreground mb-1">Email</h3>
             <p className="text-muted-foreground">hello@company.com</p>
           </div>
-          <div>
+          {/* <div>
             <h3 className="font-medium text-foreground mb-1">Phone</h3>
             <p className="text-muted-foreground">+91 96236 01286</p>
-          </div>
+          </div> */}
           <div>
             <h3 className="font-medium text-foreground mb-1">Address</h3>
             <p className="text-muted-foreground">

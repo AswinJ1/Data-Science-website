@@ -45,13 +45,13 @@ export default function CTASection() {
 
         {/* Hyperlinked Contact Info */}
         <div className="pt-6 border-t border-gray-200 flex flex-col sm:flex-row justify-center items-center gap-6 text-sm text-gray-700 font-normal">
-          <a
+          {/* <a
             href="tel:+919623601286"
             className="flex items-center gap-2 hover:text-blue-600 transition-colors"
           >
             <Phone className="h-4 w-4 text-blue-600" />
             <span>+91 96236 01286</span>
-          </a>
+          </a> */}
           <span className="hidden sm:inline text-gray-300">|</span>
           <a
             href="mailto:info@syancy.com"
